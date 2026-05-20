@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <!-- Tailwind CSS for modern, clean styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-bold text-xl tracking-tight text-indigo-600">MyPortfolio</a>
+            <div class="space-x-6 font-medium text-slate-600">
+                <a href="#about" class="hover:text-indigo-600 transition">About</a>
+                <a href="#rates" class="hover:text-indigo-600 transition">Rates</a>
+                <a href="#reviews" class="hover:text-indigo-600 transition">Reviews</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-5xl mx-auto px-6 py-20 text-center">
+        <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">
+            Hi, I'm a Developer & Analyst.
+        </h1>
+        <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8">
+            I build robust software solutions, manage complex databases, and turn raw data into actionable insights. Let's work together.
+        </p>
+        <a href="#contact" class="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold shadow-md hover:bg-indigo-700 transition">
+            Let's Talk Project
+        </a>
+    </header>
+
+    <!-- What I Do Section -->
+    <section id="about" class="bg-white py-16 border-t border-b border-slate-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 text-center">What I Do</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="text-indigo-600 text-2xl mb-3">💻</div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Software Development</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Building clean, efficient applications and tools custom-tailored to solve specific operational problems.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="text-indigo-600 text-2xl mb-3">📊</div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Data & Analytics</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Processing, analyzing, and visualizing complex datasets to uncover trends and drive strategic decisions.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                    <div class="text-indigo-600 text-2xl mb-3">🗄️</div>
+                    <h3 class="font-bold text-xl mb-2 text-slate-900">Database Management</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Designing and optimizing secure SQL databases to ensure seamless data integrity and performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rate Card Section -->
+    <section id="rates" class="py-16 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Rate Card</h2>
+            <p class="text-slate-600 text-center max-w-xl mx-auto mb-10">Transparent pricing for freelance, consulting, and project-based work.</p>
+            
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-slate-900 text-white font-medium">
+                            <th class="p-4">Service Type</th>
+                            <th class="p-4">Ideal For</th>
+                            <th class="p-4 text-right">Starting Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-semibold text-slate-900">Hourly Consulting</td>
+                            <td class="p-4 text-slate-600">Code reviews, debugging, architectural advice, or strategy sessions.</td>
+                            <td class="p-4 text-right font-bold text-indigo-600">$50 / hr</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-semibold text-slate-900">Standard Project</td>
+                            <td class="p-4 text-slate-600">End-to-end small application development, full database design, or data modeling.</td>
+                            <td class="p-4 text-right font-bold text-indigo-600">$800 / flat</td>
+                        </tr>
+                        <tr class="hover:bg-slate-50 transition">
+                            <td class="p-4 font-semibold text-slate-900">Retainer / Ongoing Support</td>
+                            <td class="p-4 text-slate-600">Dedicated monthly hours for system maintenance, continuous analytics, or updates.</td>
+                            <td class="p-4 text-right font-bold text-indigo-600">Custom Quote</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="bg-white py-16 border-t border-slate-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-slate-900 mb-10 text-center">What People Say</h2>
+            <div id="reviews-container" class="grid md:grid-cols-2 gap-8">
+                <!-- JavaScript will inject dynamic reviews here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-16 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-md mx-auto px-6">
+            <h2 class="text-3xl font-bold text-slate-900 mb-2 text-center">Work With Me</h2>
+            <p class="text-slate-600 text-center mb-8">Fill out the details below to get a project estimate started.</p>
+            <form class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Your Name</label>
+                    <input type="text" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-600" />
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Your Email</label>
+                    <input type="email" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-600" />
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Project Requirements</label>
+                    <textarea rows="4" required class="w-full border border-slate-300 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-600" placeholder="Describe what you need built or analyzed..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-slate-900 text-white font-semibold py-2.5 rounded-lg hover:bg-slate-800 transition">
+                    Submit Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Simple JavaScript for Dynamic Reviews -->
+    <script>
+        // Data array for your reviews
+        const reviewsData = [
+            {
+                name: "Sarah Jenkins",
+                role: "Operations Manager",
+                text: "Exceptional execution! Delivered our data automation script ahead of schedule. The code was exceptionally well-structured and easy to manage."
+            },
+            {
+                name: "Dr. David Kim",
+                role: "Research Coordinator",
+                text: "The data modeling work provided critical clarity for our public health analysis. Incredibly structured, professional, and attentive to technical constraints."
+            }
+        ];
+
+        // Function to render reviews onto the page
+        const container = document.getElementById('reviews-container');
+        reviewsData.forEach(review => {
+            container.innerHTML += `
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 flex flex-col justify-between">
+                    <p class="text-slate-600 italic mb-4">"${review.text}"</p>
+                    <div>
+                        <h4 class="font-bold text-slate-950">${review.name}</h4>
+                        <p class="text-xs text-slate-400 font-medium">${review.role}</p>
+                    </div>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>
